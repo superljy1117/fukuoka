@@ -53,7 +53,7 @@ footer{color:var(--sub);font-size:12px;padding:6px 16px 28px;text-align:center}
 <header>
   <h1>후쿠오카 2박 3일</h1>
   <div class="sub">2026.12.24(목) ~ 12.26(토) · 숙소: 크로스 라이프 하카타 텐진 · 이스타젯</div>
-  <div class="upd">최종 업데이트: 2026.12.04(금) 09:06</div>
+  <div class="upd">최종 업데이트: 2026.12.04(금) 10:52</div>
 </header>
 <nav id="nav"></nav>
 <main id="main"></main>
@@ -92,6 +92,10 @@ var DAYS = {
    {t:"18:45", name:"미나텐진", jp:"ミーナ天神", note:"유니클로 1~2F, GU 3F, 세리아, 3COINS, 로프트. 20:00 폐점이니 19:45까지 계산", id:"ChIJtSPre46RQTURJjCpXi0cUPo", q:"Mina Tenjin"},
    {mv:"미나텐진 → 나카스 약 1.2km (도보 15분)"},
    {t:"20:00", name:"나카스 포장마차 거리", jp:"中洲屋台", note:"18:00~자정. 구경 후 약 410m 걸어 숙소 복귀(~21:20)", id:"ChIJRbuyypWRQTURbITjwMeuLnM", q:"Nakasu Yatai"},
+   {mv:"나카스 → 숙소 복귀 길에 들르기 (숙소 바로 옆)"},
+   {t:"~21:10", name:"로손 니시나카스점 (모찌뿌요·모찌롤·낫토마키·반숙계란주먹밥·크렘브륄레·당고)", jp:"ローソン 西中洲店", note:"숙소에서 약 340m(추정), 24시간. 나카스에서 숙소로 돌아오는 길목. 모찌뿌요, 모찌롤, 낫토마키, 반숙계란 주먹밥, 크렘브륄레 구입. 당고도 여기서 먼저 찾아보기(없으면 세븐일레븐에서)", id:"ChIJw-YgRpGRQTURnXbnihqo13U", q:"LAWSON Nishinakasu Fukuoka", tag:["info","24시간"]},
+   {t:"~21:15", name:"세븐일레븐 하루요시 오도리점 (맛탕·계란샌드·오뎅)", jp:"セブンイレブン 春吉大通り店", note:"숙소에서 약 120m, 24시간. 고구마맛탕, 타마고산도, 오뎅 구입. 로손에 당고가 없었으면 여기서 찾기. 오뎅은 국물째 담아 주니 바로 먹을 게 아니면 2일차 아침용으로는 샌드위치·맛탕 위주로", q:"7-Eleven Haruyoshi Odori Fukuoka", tag:["info","24시간"]},
+   {t:"~21:20", name:"이세야 푸즈 클럽 하루요시 (2일차 아침거리 구입)", jp:"イセヤ フーズクラブ 春吉", note:"숙소에서 약 50~60m, 24시간. 도시락·빵·삼각김밥 등 구입 → 2일차 07:20 출발 전 객실에서 식사. 객실 냉장고·전자레인지는 미확인이라 차게 먹어도 되는 것 위주로", id:"ChIJiR0t55aRQTURYhKS7i4oKPA", q:"Iseya Foods Club Haruyoshi", tag:["info","24시간"]},
    {alt:"공항 도착이 늦으면: 몽벨은 저녁(21:00까지)으로, 미쓰코시(20:00 폐점)는 저녁 식사 후로 옮깁니다. 후쿠오카 파르코는 시간이 남을 때만 가는 옵션."}
   ]},
  "day2": {
@@ -113,7 +117,8 @@ var DAYS = {
  "day3": {
   label: "3일차", title: "12/26 (토) 하카타역 점심 · 쇼핑 · 귀국", sub: "11:00 체크아웃 → 18:05 후쿠오카 출발",
   items: [
-   {t:"아침", name:"코메다커피 (숙소 근처)", note:"간단히 먹기"},
+   {t:"아침", name:"코메다커피 텐진점", jp:"コメダ珈琲店 天神", note:"숙소에서 서쪽으로 약 410m, 도보 5분(추정). 07:00~23:00 영업. 간단히 먹고 체크아웃 전에 숙소 복귀. 전화 +81 92-771-1959", id:"ChIJf2k-qpGRQTURkiCzcz9Ql8A", q:"Komeda Coffee Tenjin Fukuoka"},
+   {t:"아침 대안", name:"빵스톡 텐진점 (코메다 대신)", jp:"Pain Stock 天神", note:"니시나카스 6-17, 숙소에서 약 620m, 도보 8분(추정). 화~일 08:00~19:00(월 휴무, 12/26은 토요일이라 영업). 명란 바게트가 대표. 오픈 전 줄이 길어 15분 이상 일찍 가서 대기(대기 15~40분 후기). 먹고 갈 땐 커피를 먼저 주문 후 자리. 전화 +81 92-406-5178", id:"ChIJz9ts13KRQTURQyvK5ZS2qTA", q:"Pain Stock Tenjin Fukuoka", tag:["info","대안"]},
    {t:"11:00", name:"체크아웃", jp:"クロスライフ博多天神", note:"하카타역까지 지하철·택시 10~15분(추정)", id:"ChIJlZDi2JaRQTURxGdb1977HPI", q:"Cross Life Hakata Tenjin"},
    {t:"11:15", name:"하카타역: 코인로커에 캐리어 보관", jp:"아뮤플라자 하카타 3F 빔즈 → 한큐와 아뮤플라자 사이 3층 개찰구 근처", note:"블로그 정보로 비교적 여유롭다고 함. 빈 칸은 현장 확인, 없으면 다른 층이나 버스터미널 쪽", id:"ChIJdbP55seRQTURkIu5RT0r4i4", q:"Hakata Station", tag:["warn","현장 확인"]},
    {t:"11:40", name:"점심 1순위: 스시사카바 사시스 하카타 MING점", jp:"寿司酒場 さしす 博多マイング店", note:"11:00~22:00. 점심 대기 30분~1시간. 전화 +81 92-432-5005", id:"ChIJbTpEtZGRQTURUhT_1OkCm8o", q:"Sushi Sakaba Sashisu Hakata MING", tag:["info","1순위"]},
@@ -140,6 +145,21 @@ var TODO = [
  "투어 집합 시각(바우처) 확인",
  "하카타역 3층 코인로커 빈 칸 확인"
 ];
+
+
+var SHOP = [
+ ["드럭스토어", ["휴먼메이드 L (총장 67, 가슴둘레 51 이상)","세잔느 하이라이터","ROHTO 나미다로토 드라이에이드 콘택트 인공눈물","비타민C 세안제","쥬디돌 쉐딩 4구","메탈 마스카라, 리무버","비세 레이어드 후루리 치크","시세이도 뷰러 213","카오 케프 헤어스프레이","맨소래담 립퐁듀","빨강 얼룩제거제","62칫솔","용각산 캔디, 가루","오타이산 소화제","Rx 파스?","시오콘부"]],
+ ["스타벅스", ["스타벅스 2way 스텐컵"]],
+ ["몽벨", ["몽벨 백팩","몽벨 플리스 니트 가디건","몽벨 부츠"]],
+ ["유니클로 / GU", ["유니클로 후디","유니클로 헨리넥 스카이 XL","유니클로 헨리넥 퍼플 L","유니클로 트라이앵글 스카프","GU 헨리넥","GU 후리스 재킷 핑크 (49,900원)"]],
+ ["무인양품", ["무지 쌀겨 에센스, 클렌징, 넥워머 후드"]],
+ ["로프트 / 도큐핸즈", ["쿠루토가 다이브","톰보 후미(FUMI) 샤프 씨블루"]],
+ ["베이프", ["베이프 긴팔티"]],
+ ["스탠다드프로덕트 / 세리아 / 3COINS", ["스탠다드프로덕트 지퍼 에코백 (큰 것)","스탠다드프로덕트 ㄱ자 지퍼 파우치","세리아 가방끈 정리 버튼","3COINS 눈금 있는 국자(스푼) 330엔"]],
+ ["1일차 귀가길 편의점 (2일차 아침거리)", ["[로손] 모찌뿌요","[로손] 모찌롤","[로손] 낫토마키","[로손] 반숙계란 주먹밥","[로손] 크렘브륄레","당고 (로손, 없으면 세븐일레븐)","[세븐일레븐] 고구마 맛탕","[세븐일레븐] 타마고산도","[세븐일레븐] 오뎅"]]
+];
+var SHOPDONE = {};
+try { SHOPDONE = JSON.parse(localStorage.getItem("fk_shop") || "{}") || {}; } catch (e) { SHOPDONE = {}; }
 
 var navEl = document.getElementById("nav"), mainEl = document.getElementById("main");
 
@@ -169,13 +189,25 @@ function renderInfo(){
     '<img class="proof-img" src="' + PROOF.maedaya + '" alt="마에다야 이마이즈미 예약 확인 화면">' +
     '</section><section class="box"><h2>확인할 것</h2><ul>';
   TODO.forEach(function(t){ h += '<li>' + esc(t) + '</li>'; });
-  h += '</ul></section><section class="box"><h2>메모</h2><ul>' +
+  h += '</ul></section><section class="box"><h2>살 것</h2><p class="note">체크 표시는 이 기기에서만 저장됩니다.</p>';
+  SHOP.forEach(function(g, gi){
+    h += '<h3 style="font-size:13px;margin:12px 0 4px">' + esc(g[0]) + '</h3><ul style="list-style:none;padding-left:0;margin:0">';
+    g[1].forEach(function(n, i){ var k = gi + "-" + i; h += '<li><label><input type="checkbox" data-shop="' + k + '"' + (SHOPDONE[k] ? ' checked' : '') + '> ' + esc(n) + '</label></li>'; });
+    h += '</ul>';
+  });
+  h += '</section><section class="box"><h2>메모</h2><ul>' +
     '<li>공항 → 텐진: 국제선 8번 승강장 버스 (니시테쓰 텐진 고속버스터미널행, 약 30분, 500엔)</li>' +
     '<li>숙소 체크인 14:30~15:00 / 체크아웃 11:00</li>' +
     '<li>귀국편: 18:05 후쿠오카 출발, 공항에는 16:00~16:05 도착 목표</li></ul></section>';
   return h;
 }
 
+mainEl.addEventListener("change", function(e){
+  var t = e.target; var k = t && t.getAttribute && t.getAttribute("data-shop");
+  if (!k) return;
+  if (t.checked) SHOPDONE[k] = 1; else delete SHOPDONE[k];
+  try { localStorage.setItem("fk_shop", JSON.stringify(SHOPDONE)); } catch (er) {}
+});
 mainEl.addEventListener("click", function(e){
   var t = e.target; if (!t || !t.getAttribute) return;
   var p = t.getAttribute("data-proof");
